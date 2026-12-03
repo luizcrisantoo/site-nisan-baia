@@ -1,0 +1,9 @@
+/* Paleta do Dr. Nisan: verde das artes e da logo do consultório */
+:root {
+  --brand: #2f5d34; --brand-strong: #264c2a; --brand-deep: #1c3a20; --gold: #dcebd2; --accent: #8dbb6e; --wine: #122614; --wine-deep: #0b1a0d;
+  --bg-1: #f8fbf7; --bg-2: #eef4ec; --bg-3: #dde9d8; --bg-4: #264c2a; --bg-5: #1f4023; --bg-6: #1c3a20; --bg-7: #132a16;
+  --text: #1a261b; --text-muted: #4b5a4c; --text-on-dark: #fbf8f6; --text-on-dark-muted: #d6e6d0; --line: #e0eadc;
+  --font-title: 'Marcellus', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
